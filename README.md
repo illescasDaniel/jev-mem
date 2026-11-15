@@ -13,6 +13,12 @@ summarise, tag, deduplicate and re-rank on every write and read: slow, expensive
 jevmem takes the approach of the [**Jev-Mem paper**](https://arxiv.org/abs/2609.23986)
 (*Jev-Mem: System-One-Controlled Agentic Memory for Efficient AI Agents*): split the work.
 
+> [!NOTE]
+> For memory about a single project, [memory-1](https://github.com/illescasDaniel/memory-1-skill) is potentially a
+> better choice: plain Markdown notes in the repository, no service or database. In a benchmark on one real project
+> (30 questions about past decisions) it scored 1.59 out of 2 against 0.86 for jev-mem. It is one project, so treat it
+> as a direction, not a ranking; see the [benchmark](https://github.com/illescasDaniel/memory-1-skill/blob/main/docs/benchmark.md).
+
 - **System One** (fast, cheap): [Jev](https://typesafe.ai) answers *typed questions* with probabilities. Is this note
   safe? what kind is it? does it contradict an older one? which notes matter for this question? is that enough yet?
 - **System Two** (slow, smart): your agent (Claude) writes the notes, synthesises patterns and answers.
